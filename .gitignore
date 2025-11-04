@@ -1,0 +1,18 @@
+# Test files
+test_*.txt
+*.txt
+!README.md
+
+# Compiled binaries
+client
+server
+*.o
+*.out
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
